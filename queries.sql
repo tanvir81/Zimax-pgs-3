@@ -1,13 +1,6 @@
--- ============================================================================
--- EventHive Reporting Queries (PostgreSQL)
--- File: queries.sql
--- Database: eventhive
--- Tables: users, events, bookings
--- ============================================================================
 
 -- Query 1
--- Booking history: list every booking (both confirmed and cancelled) with the
--- attendee's name and event title, ordered from oldest/lowest booking ID.
+
 SELECT
     b.id             AS booking_id,
     u.name           AS attendee_name,
@@ -22,8 +15,7 @@ INNER JOIN events AS e ON e.id = b.event_id
 ORDER BY b.id ASC;
 
 -- Query 2
--- Events with no booking history: find events that have never received any
--- booking row (an event with only cancelled bookings still has history).
+
 SELECT
     e.id       AS event_id,
     e.title    AS title,
@@ -37,9 +29,7 @@ WHERE NOT EXISTS (
 ORDER BY e.id ASC;
 
 -- Query 3
--- Available technology events: list tech events with at least one open seat
--- starting on or after 2027-02-01 09:00:00+06 (inclusive), sorted by start
--- time and then event ID.
+
 SELECT
     e.id              AS event_id,
     e.title           AS title,
@@ -52,10 +42,7 @@ WHERE e.category = 'tech'
 ORDER BY e.date ASC, e.id ASC;
 
 -- Query 4
--- Ticket sales and revenue by event: report events with strictly more than two
--- confirmed bookings. Cancelled bookings are filtered out before grouping,
--- grouping by e.id keeps events with duplicate titles separate, and
--- SUM(b.total_price) preserves historical ticket prices at booking time.
+
 SELECT
     e.id                  AS event_id,
     e.title               AS title,
