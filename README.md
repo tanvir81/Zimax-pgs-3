@@ -143,7 +143,7 @@ Stores ticket reservations and links attendees to events. A user may book the sa
 
 The ERD uses **Crow's Foot notation** (`||` mandatory one on parent ends; `o<` optional many on child ends) with `users`, `events`, and `bookings` arranged to clearly separate event ownership (`organizes`) from event attendance (`makes` / `has`).
 
-- **Viewable ERD Link:** `<PASTE_PUBLICLY_VIEWABLE_ERD_LINK_HERE>`
+- **Viewable ERD Link:** [Open EventHive ERD](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&title=EventHive%20%E2%80%94%20Entity%20Relationship%20Diagram%20%28PostgreSQL%29&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1U6ih7BFaXoeJSo6N_izCyl_AhgUmqhb8%26export%3Ddownload)
 
 ---
 
@@ -214,7 +214,7 @@ If you are running the full local project scripts from the local project root us
 
 ## 10. Viva Video
 
-- **Viva Video Link:** `<PASTE_PUBLICLY_ACCESSIBLE_VIVA_VIDEO_LINK_HERE>`
+- **Viva Video Link:** [Watch EventHive Viva Videos](https://drive.google.com/drive/folders/1jnPISad6Yt9hn6hqPP4toHt_nayoUcN8?usp=sharing)
 
 ---
 
